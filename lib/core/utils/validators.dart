@@ -1,0 +1,10 @@
+class Validators {
+  static String? requiredField(String? value, {String fieldName = 'Field'}) {
+    if (value == null || value.trim().isEmpty) return '$fieldName is required';
+    return null;
+  }
+
+  static bool isValidPassword(String value) => value.length >= 6;
+}
+
+

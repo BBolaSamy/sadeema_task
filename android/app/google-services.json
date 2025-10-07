@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "105218744653",
+    "project_id": "sadeema-task",
+    "storage_bucket": "sadeema-task.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:105218744653:android:21f7d7cbf78d7c2f3b9704",
+        "android_client_info": {
+          "package_name": "com.example.sadeema_task"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVswnuWlsYKMasIfg_JCs5ME66_47cEwA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
